@@ -1,0 +1,19 @@
+# Welcome to the MMsq!
+
+##  ABOUT 
+***
+
+
+
+
+## TEAM MEMBERS: 
+
+**PROJECT MANAGER:**
+* MEERA VARIA 
+
+**SYSTEM ANALYST:**
+* QASIM JILLANI 
+
+**DEVELOPERS:** 
+* MATHUNILA NITHARSAN 
+* SUFIYAAN HUSSAIN 
