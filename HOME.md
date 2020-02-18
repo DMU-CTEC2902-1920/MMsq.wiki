@@ -4,40 +4,47 @@
 ***
 **Game Review Website**
 
-We have chosen to create a game review website. This allows the users to review a game and view trailers about the game itself. This will give them an idea of what the game entails before playing it. They are able to add comments about the developers and reply to other user comments which has a separate page that lists all the reviews. There will also be a page about the developers which links all the games they have created. Each review will have a score out of ten e.g. (“score: 7.5 out of 10) which will be given by the users or game players. This allows other users to view a league table of games that are most popular or least popular. Users can also tag games by genre (action, adventure, etc..) if they are looking for something specific, users can have a particular tag to be able to filter the best or worse tables within the games that are tagged with the specified tag. The benefits of all this is if they search for a specific genre, this allows the users to find a game easier and quickly accordingly to their preferences. 
+The scenario we have chosen is to 'Create A Game Review Website'.
 
-**The web pages that will created by the developers are:**
-** 1) Game Review**
-* Add description 
-* Add reviews
-* Review rating 
-* Add trailer of the game  
+The game review website provides an insight for users to read, review and view trailers about the game. This will give them an idea of what the game entails before playing it. 
+
+For the 'Games Review Page', users will be able to add a review which has an additional functionality of scoring the game out of ten e.g.(score: 7.5 out of 10) for each review. There will be a game description and the trailer for users to gain knowledge on. 
+
+For the 'Developer Page', users are able to add comments about the developers and reply to each others' comments. This will be presented on a separate page listing all the users comments. It will also include all the links of the games that they have created. The administrator has the ability to moderate, delete & block users that violate the community guidelines. 
+
+For the 'League Table Page', users can view a league table of games that are most popular or least popular which can be tagged by specific genre (action, adventure, etc..) This function would be beneficial because it allows the users to find a game easier and quickly accordingly to their search preferences. 
+
+### Main Web Pages:
+***
+
+**1) Game Review** 
 
 **2) Developers**
-* Links all the games that they have created
-* Add comments 
-* Reply to each other's comments 
-* Moderate, delete & block users
 
 **3) League Table** 
-* Tag games by their genre 
-* Filter the best/worst tables with the games tagged
 
-Additional Web Pages: 
-* Home Page
-* Contact Us
-* FAQ/Help
-* Login
-* Create Account 
+### Additional Web Pages:
 
-## TEAM MEMBERS: 
+***
 
-**PROJECT MANAGER:**
-* MEERA VARIA 
+**4) Home Page**
 
-**SYSTEM ANALYST:**
-* QASIM JILLANI 
+**5) Contact Us**
 
-**DEVELOPERS:** 
-* MATHUNILA NITHARSAN 
-* SUFIYAAN HUSSAIN 
+**6) FAQ/Help**
+
+**7) Login**
+
+**8) Create Account**
+
+## TEAM MEMBERS:
+***
+ 
+
+**Project Manager:** Meera Varia
+
+**System Analyst:** Qasim Jillani 
+
+**Developers:** 
+* Mathunila Nitharsan
+* Sufiyaan Hussain
