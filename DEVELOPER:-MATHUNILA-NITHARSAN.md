@@ -3,7 +3,7 @@
 **Role:** Developer Role 
 
 # PROJECT OBJECTIVES
-## As a developer in general: 
+## As a Developer in general: 
 ***
 
 
@@ -19,7 +19,7 @@
 
 * Constantly performing a variety of testing on all produced methods and functions to avoid any broken code/conflicts being passed on to the master/other branches. 
 
-## As an individual developer: 
+## As an Individual Developer: 
 ***
 
 
