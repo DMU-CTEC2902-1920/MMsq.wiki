@@ -37,6 +37,7 @@ For the 'League Table Page', users can view a league table of games that are mos
 
 **8) Create Account**
 
+**9) Terms and Conditions**
 ## TEAM MEMBERS:
 ***
  
